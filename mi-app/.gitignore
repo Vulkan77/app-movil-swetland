@@ -7,10 +7,33 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Frontend
 node_modules
 dist
 dist-ssr
 *.local
+
+# Python - Entornos virtuales
+venv*/
+venv_mobile/
+.env
+
+# Python - Cache y archivos compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Python - Archivos de entorno
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Base de datos local
+*.db
+*.sqlite3
 
 # Editor directories and files
 .vscode/*
