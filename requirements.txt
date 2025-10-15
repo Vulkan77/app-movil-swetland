@@ -9,3 +9,4 @@ Flask-SQLAlchemy==3.0.5
 mysql-connector-python==8.1.0
 PyMySQL==1.1.0
 cryptography==41.0.7
+Flask-MySQLdb==1.0.1
